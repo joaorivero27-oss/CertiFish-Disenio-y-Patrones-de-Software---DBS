@@ -8,7 +8,7 @@ CertiFish es una plataforma de trazabilidad para la pesca artesanal peruana: reg
 - [`Test-Use-Cases/`](Test-Use-Cases): Test Use Cases en Cucumber de las 16 Historias de Usuario (sección 17 del informe). Instrucciones en su README.
 
 ## Equipo
-- Fiestas Galán, Lionel Jesús
+- Fiestas Galnn, Lionel Jesus
 - Lazo Yactayo, Mathias Alejandro
 - Modesto Alarcón, Maricel Azul
 - Rivero Medina, Joao Armando
