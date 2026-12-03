@@ -44,6 +44,7 @@ Característica: HU-02 Verificación automática de la captura registrada
     Cuando el sistema ejecuta la verificación automática
     Entonces la captura queda en estado "Pendiente de revisión manual" con el motivo "Discrepancia entre el GPS y los metadatos EXIF"
 
+
   Esquema del escenario: Falla del servicio de verificación
     Dado que el servicio de verificación <falla>
     Cuando el sistema ejecuta la verificación automática
