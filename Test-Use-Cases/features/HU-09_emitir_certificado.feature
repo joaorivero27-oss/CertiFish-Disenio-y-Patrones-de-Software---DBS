@@ -15,6 +15,7 @@ Característica: HU-09 Emitir el certificado de trazabilidad del lote
       | C-02   | Luis Ramos  | PT-0102     | Pota    | 2026-11-24 | Aprobada   |
     Y que el Coordinador consolidó las capturas "C-01 y C-02" en el lote "L-001"
 
+
   Escenario: Emisión del certificado de un lote consolidado
     Cuando el Coordinador solicita emitir el certificado del lote "L-001"
     Entonces el sistema genera el certificado con un código de verificación
