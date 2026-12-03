@@ -5,6 +5,7 @@ Característica: HU-14 Restricción de funcionalidades según rol
   Quiero que el sistema me muestre solo las funcionalidades correspondientes a mi rol
   Para evitar acciones que no me corresponden y proteger la integridad del proceso
 
+
   Antecedentes:
     Dado que el Coordinador "Carlos Ruiz" gestiona la cooperativa "Cooperativa Pesquera Paita"
     Y que el Patrón de embarcación "Juan Quispe" opera la embarcación "PT-0101" de la cooperativa "Cooperativa Pesquera Paita"
